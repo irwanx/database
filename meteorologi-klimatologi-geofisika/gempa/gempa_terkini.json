@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "29 Nov 2026 04:03:26 WIB",
+    "lintang": "2.98 LU",
+    "bujur": "126.81 BT",
+    "magnitudo": "5.1",
+    "kedalaman": "10 km",
+    "wilayah": "114 km Tenggara MELONGUANE-SULUT"
+  },
+  {
     "waktu": "26 Nov 2026 16:08:39 WIB",
     "lintang": "10.79 LS",
     "bujur": "117.26 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.1",
     "kedalaman": "10 km",
     "wilayah": "116 km TimurLaut HALMAHERASELATAN-MALUT"
-  },
-  {
-    "waktu": "10 Nov 2026 15:34:04 WIB",
-    "lintang": "0.19 LS",
-    "bujur": "132.98 BT",
-    "magnitudo": "5.3",
-    "kedalaman": "10 km",
-    "wilayah": "69 km BaratLaut KEBARMANOKWARI-PAPUABRT"
   }
 ]
