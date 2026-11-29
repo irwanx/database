@@ -1,5 +1,21 @@
 [
   {
+    "waktu": "30 Nov 2026 02:39:46 WIB",
+    "lintang": "8.29 LS",
+    "bujur": "120.58 BT",
+    "magnitudo": "4.4",
+    "kedalaman": "7 km",
+    "dirasakan": "II Kab. Manggarai"
+  },
+  {
+    "waktu": "30 Nov 2026 00:37:51 WIB",
+    "lintang": "8.19 LS",
+    "bujur": "121.35 BT",
+    "magnitudo": "3.5",
+    "kedalaman": "5 km",
+    "dirasakan": "II Kab. Manggarai"
+  },
+  {
     "waktu": "29 Nov 2026 21:33:41 WIB",
     "lintang": "8.55 LS",
     "bujur": "116.04 BT",
@@ -102,21 +118,5 @@
     "magnitudo": "5.4",
     "kedalaman": "10 km",
     "dirasakan": "II Tahuna"
-  },
-  {
-    "waktu": "22 Nov 2026 06:16:01 WIB",
-    "lintang": "2.29 LS",
-    "bujur": "140.30 BT",
-    "magnitudo": "4.8",
-    "kedalaman": "6 km",
-    "dirasakan": "II - III Kota Jayapura, II - III Kab. Jayapura"
-  },
-  {
-    "waktu": "22 Nov 2026 02:52:18 WIB",
-    "lintang": "1.27 LS",
-    "bujur": "100.28 BT",
-    "magnitudo": "4.2",
-    "kedalaman": "55 km",
-    "dirasakan": "II - III Kota Padang, II - III Pesisir Selatan, I - II Solok"
   }
 ]
