@@ -1,5 +1,21 @@
 [
   {
+    "waktu": "29 Nov 2026 21:33:41 WIB",
+    "lintang": "8.55 LS",
+    "bujur": "116.04 BT",
+    "magnitudo": "3.0",
+    "kedalaman": "12 km",
+    "dirasakan": "III Kota Mataram"
+  },
+  {
+    "waktu": "29 Nov 2026 21:14:12 WIB",
+    "lintang": "8.31 LS",
+    "bujur": "120.54 BT",
+    "magnitudo": "3.6",
+    "kedalaman": "3 km",
+    "dirasakan": "II - III Kab. Manggarai"
+  },
+  {
     "waktu": "28 Nov 2026 15:30:40 WIB",
     "lintang": "5.03 LU",
     "bujur": "94.50 BT",
@@ -102,21 +118,5 @@
     "magnitudo": "4.2",
     "kedalaman": "55 km",
     "dirasakan": "II - III Kota Padang, II - III Pesisir Selatan, I - II Solok"
-  },
-  {
-    "waktu": "21 Nov 2026 16:42:11 WIB",
-    "lintang": "7.88 LS",
-    "bujur": "127.51 BT",
-    "magnitudo": "7.2",
-    "kedalaman": "125 km",
-    "dirasakan": "IV Tiakur, III Saumlaki, III Waingapu, II-III Kupang, III Kab. Alor, IV Romang, IV Pulau Babar, II-III Kota Kupang, II-III Kab. Kupang, II-III Kab. Timur Tengah Utara, II-III Kab. Malaka, II-III Kab. Melu, II-III Kab. Lembata"
-  },
-  {
-    "waktu": "21 Nov 2026 09:37:18 WIB",
-    "lintang": "8.14 LS",
-    "bujur": "120.46 BT",
-    "magnitudo": "4.0",
-    "kedalaman": "5 km",
-    "dirasakan": "II - III Kab. Manggarai"
   }
 ]

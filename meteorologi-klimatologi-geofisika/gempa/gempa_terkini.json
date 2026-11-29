@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "29 Nov 2026 22:18:57 WIB",
+    "lintang": "0.10 LU",
+    "bujur": "124.09 BT",
+    "magnitudo": "5.1",
+    "kedalaman": "10 km",
+    "wilayah": "32 km Tenggara BOLAANGUKI-BOLSEL-SULUT"
+  },
+  {
     "waktu": "29 Nov 2026 08:30:49 WIB",
     "lintang": "3.00 LU",
     "bujur": "126.76 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.4",
     "kedalaman": "323 km",
     "wilayah": "265 km Tenggara BURUSELATAN-MALUKU"
-  },
-  {
-    "waktu": "15 Nov 2026 22:41:15 WIB",
-    "lintang": "1.79 LU",
-    "bujur": "122.30 BT",
-    "magnitudo": "5.4",
-    "kedalaman": "465 km",
-    "wilayah": "127 km BaratLaut GORONTALOUTARA-GORONTALO"
   }
 ]
