@@ -1,5 +1,21 @@
 [
   {
+    "waktu": "30 Nov 2026 11:59:30 WIB",
+    "lintang": "8.56 LS",
+    "bujur": "116.06 BT",
+    "magnitudo": "3.2",
+    "kedalaman": "11 km",
+    "dirasakan": "III Kota Mataram , III Kab. Lombok Barat, III Kab. Lombok Tengah, III Kab. Lombok Utara"
+  },
+  {
+    "waktu": "30 Nov 2026 08:39:06 WIB",
+    "lintang": "9.54 LS",
+    "bujur": "117.26 BT",
+    "magnitudo": "4.3",
+    "kedalaman": "10 km",
+    "dirasakan": "II - III Kab. Sumbawa Barat, II - III Kab. Sumbawa"
+  },
+  {
     "waktu": "30 Nov 2026 02:39:46 WIB",
     "lintang": "8.29 LS",
     "bujur": "120.58 BT",
@@ -102,21 +118,5 @@
     "magnitudo": "5.5",
     "kedalaman": "56 km",
     "dirasakan": "III Luwuk, III Kota Gorontalo, III Kab. Gorontalo, III Bone Bolango, III Gorontalo Utara, III Pohuwato, III Minahasa Tenggara, III Boalemo"
-  },
-  {
-    "waktu": "25 Nov 2026 12:33:27 WIB",
-    "lintang": "8.14 LS",
-    "bujur": "120.49 BT",
-    "magnitudo": "4.0",
-    "kedalaman": "5 km",
-    "dirasakan": "II Kab. Manggarai"
-  },
-  {
-    "waktu": "22 Nov 2026 14:54:39 WIB",
-    "lintang": "3.12 LU",
-    "bujur": "126.57 BT",
-    "magnitudo": "5.4",
-    "kedalaman": "10 km",
-    "dirasakan": "II Tahuna"
   }
 ]
