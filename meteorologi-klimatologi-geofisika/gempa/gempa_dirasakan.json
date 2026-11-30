@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "30 Nov 2026 19:28:04 WIB",
+    "lintang": "5.34 LS",
+    "bujur": "104.59 BT",
+    "magnitudo": "4.1",
+    "kedalaman": "4 km",
+    "dirasakan": "II - III Tanggamus"
+  },
+  {
     "waktu": "30 Nov 2026 11:59:30 WIB",
     "lintang": "8.56 LS",
     "bujur": "116.06 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "3.5",
     "kedalaman": "5 km",
     "dirasakan": "II - III Kab. Manggarai"
-  },
-  {
-    "waktu": "25 Nov 2026 19:08:11 WIB",
-    "lintang": "0.43 LS",
-    "bujur": "123.08 BT",
-    "magnitudo": "5.5",
-    "kedalaman": "56 km",
-    "dirasakan": "III Luwuk, III Kota Gorontalo, III Kab. Gorontalo, III Bone Bolango, III Gorontalo Utara, III Pohuwato, III Minahasa Tenggara, III Boalemo"
   }
 ]
