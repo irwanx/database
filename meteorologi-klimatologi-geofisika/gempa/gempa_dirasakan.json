@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "01 Des 2026 05:18:01 WIB",
+    "lintang": "2.61 LS",
+    "bujur": "140.99 BT",
+    "magnitudo": "4.1",
+    "kedalaman": "16 km",
+    "dirasakan": "II - III Kota Jayapura"
+  },
+  {
     "waktu": "30 Nov 2026 19:28:04 WIB",
     "lintang": "5.34 LS",
     "bujur": "104.59 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "4.2",
     "kedalaman": "14 km",
     "dirasakan": "II-III Manokwari"
-  },
-  {
-    "waktu": "25 Nov 2026 20:28:30 WIB",
-    "lintang": "8.36 LS",
-    "bujur": "120.52 BT",
-    "magnitudo": "3.5",
-    "kedalaman": "5 km",
-    "dirasakan": "II - III Kab. Manggarai"
   }
 ]
