@@ -1,5 +1,29 @@
 [
   {
+    "waktu": "03 Des 2026 18:32:10 WIB",
+    "lintang": "8.37 LS",
+    "bujur": "121.40 BT",
+    "magnitudo": "5.5",
+    "kedalaman": "10 km",
+    "wilayah": "35 km TimurLaut MBAY-NAGEKEO-NTT"
+  },
+  {
+    "waktu": "03 Des 2026 03:07:16 WIB",
+    "lintang": "3.05 LU",
+    "bujur": "126.91 BT",
+    "magnitudo": "5.2",
+    "kedalaman": "80 km",
+    "wilayah": "108 km Tenggara MELONGUANE-SULUT"
+  },
+  {
+    "waktu": "02 Des 2026 20:17:44 WIB",
+    "lintang": "0.76 LS",
+    "bujur": "99.71 BT",
+    "magnitudo": "5.5",
+    "kedalaman": "55 km",
+    "wilayah": "49 km BaratDaya PARIAMAN-SUMBAR"
+  },
+  {
     "waktu": "29 Nov 2026 22:18:57 WIB",
     "lintang": "0.10 LU",
     "bujur": "124.09 BT",
@@ -94,29 +118,5 @@
     "magnitudo": "5.8",
     "kedalaman": "10 km",
     "wilayah": "49 km TimurLaut RUTENG-MANGGARAI-NTT"
-  },
-  {
-    "waktu": "18 Nov 2026 10:24:03 WIB",
-    "lintang": "2.83 LS",
-    "bujur": "136.73 BT",
-    "magnitudo": "5.3",
-    "kedalaman": "56 km",
-    "wilayah": "75 km BaratLaut INTANJAYA-PAPUATENGAH"
-  },
-  {
-    "waktu": "17 Nov 2026 04:11:20 WIB",
-    "lintang": "6.03 LS",
-    "bujur": "131.62 BT",
-    "magnitudo": "7.1",
-    "kedalaman": "115 km",
-    "wilayah": "130 km BaratDaya MALUKUTENGGARA"
-  },
-  {
-    "waktu": "16 Nov 2026 03:51:57 WIB",
-    "lintang": "5.97 LS",
-    "bujur": "128.82 BT",
-    "magnitudo": "5.4",
-    "kedalaman": "323 km",
-    "wilayah": "265 km Tenggara BURUSELATAN-MALUKU"
   }
 ]
