@@ -1,5 +1,21 @@
 [
   {
+    "waktu": "04 Des 2026 17:07:59 WIB",
+    "lintang": "4.32 LS",
+    "bujur": "101.96 BT",
+    "magnitudo": "4.4",
+    "kedalaman": "25 km",
+    "dirasakan": "II - III Kota Bengkulu"
+  },
+  {
+    "waktu": "04 Des 2026 17:00:59 WIB",
+    "lintang": "8.17 LS",
+    "bujur": "120.49 BT",
+    "magnitudo": "4.1",
+    "kedalaman": "5 km",
+    "dirasakan": "II-III Kab. Manggarai"
+  },
+  {
     "waktu": "04 Des 2026 09:18:12 WIB",
     "lintang": "8.52 LS",
     "bujur": "116.06 BT",
@@ -102,21 +118,5 @@
     "magnitudo": "4.3",
     "kedalaman": "10 km",
     "dirasakan": "II - III Kab. Sumbawa Barat, II - III Kab. Sumbawa"
-  },
-  {
-    "waktu": "30 Nov 2026 02:39:46 WIB",
-    "lintang": "8.29 LS",
-    "bujur": "120.58 BT",
-    "magnitudo": "4.4",
-    "kedalaman": "7 km",
-    "dirasakan": "II Kab. Manggarai"
-  },
-  {
-    "waktu": "30 Nov 2026 00:37:51 WIB",
-    "lintang": "8.19 LS",
-    "bujur": "121.35 BT",
-    "magnitudo": "3.5",
-    "kedalaman": "5 km",
-    "dirasakan": "II Kab. Manggarai"
   }
 ]
