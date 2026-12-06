@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "07 Des 2026 00:33:58 WIB",
+    "lintang": "10.36 LS",
+    "bujur": "122.57 BT",
+    "magnitudo": "5.3",
+    "kedalaman": "28 km",
+    "wilayah": "74 km BaratLaut ROTENDAO-NTT"
+  },
+  {
     "waktu": "06 Des 2026 13:03:18 WIB",
     "lintang": "6.25 LS",
     "bujur": "113.07 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.2",
     "kedalaman": "10 km",
     "wilayah": "199 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT"
-  },
-  {
-    "waktu": "19 Nov 2026 08:34:48 WIB",
-    "lintang": "0.47 LU",
-    "bujur": "96.56 BT",
-    "magnitudo": "5.4",
-    "kedalaman": "12 km",
-    "wilayah": "114 km BaratDaya NIASBARAT-SUMUT"
   }
 ]
