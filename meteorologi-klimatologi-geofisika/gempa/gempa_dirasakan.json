@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "06 Des 2026 13:03:18 WIB",
+    "lintang": "6.25 LS",
+    "bujur": "113.07 BT",
+    "magnitudo": "5.1",
+    "kedalaman": "595 km",
+    "dirasakan": "III Kab. Badung, II Kota Denpasar"
+  },
+  {
     "waktu": "05 Des 2026 18:50:26 WIB",
     "lintang": "8.07 LS",
     "bujur": "120.67 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "4.1",
     "kedalaman": "4 km",
     "dirasakan": "II - III Tanggamus"
-  },
-  {
-    "waktu": "30 Nov 2026 11:59:30 WIB",
-    "lintang": "8.56 LS",
-    "bujur": "116.06 BT",
-    "magnitudo": "3.2",
-    "kedalaman": "11 km",
-    "dirasakan": "III Kota Mataram , III Kab. Lombok Barat, III Kab. Lombok Tengah, III Kab. Lombok Utara"
   }
 ]

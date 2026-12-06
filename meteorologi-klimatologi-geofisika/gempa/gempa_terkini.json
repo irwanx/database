@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "06 Des 2026 13:03:18 WIB",
+    "lintang": "6.25 LS",
+    "bujur": "113.07 BT",
+    "magnitudo": "5.1",
+    "kedalaman": "595 km",
+    "wilayah": "89 km TimurLaut BANGKALAN-JATIM"
+  },
+  {
     "waktu": "03 Des 2026 18:32:10 WIB",
     "lintang": "8.37 LS",
     "bujur": "121.40 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.4",
     "kedalaman": "12 km",
     "wilayah": "114 km BaratDaya NIASBARAT-SUMUT"
-  },
-  {
-    "waktu": "18 Nov 2026 11:41:32 WIB",
-    "lintang": "8.17 LS",
-    "bujur": "120.54 BT",
-    "magnitudo": "5.8",
-    "kedalaman": "10 km",
-    "wilayah": "49 km TimurLaut RUTENG-MANGGARAI-NTT"
   }
 ]
