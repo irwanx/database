@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "07 Des 2026 14:10:25 WIB",
+    "lintang": "0.16 LS",
+    "bujur": "123.12 BT",
+    "magnitudo": "4.7",
+    "kedalaman": "95 km",
+    "dirasakan": "II Kota Gorontalo, II Bone Bolango"
+  },
+  {
     "waktu": "07 Des 2026 07:49:06 WIB",
     "lintang": "1.05 LS",
     "bujur": "134.64 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "3.2",
     "kedalaman": "12 km",
     "dirasakan": "III Kota Mataram , III Kab. Lombok Barat"
-  },
-  {
-    "waktu": "01 Des 2026 05:18:01 WIB",
-    "lintang": "2.61 LS",
-    "bujur": "140.99 BT",
-    "magnitudo": "4.1",
-    "kedalaman": "16 km",
-    "dirasakan": "II - III Kota Jayapura"
   }
 ]
