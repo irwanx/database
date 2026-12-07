@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "07 Des 2026 07:49:06 WIB",
+    "lintang": "1.05 LS",
+    "bujur": "134.64 BT",
+    "magnitudo": "4.3",
+    "kedalaman": "11 km",
+    "dirasakan": "II Kab. Biak Numfor"
+  },
+  {
     "waktu": "06 Des 2026 13:03:18 WIB",
     "lintang": "6.25 LS",
     "bujur": "113.07 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "4.1",
     "kedalaman": "16 km",
     "dirasakan": "II - III Kota Jayapura"
-  },
-  {
-    "waktu": "30 Nov 2026 19:28:04 WIB",
-    "lintang": "5.34 LS",
-    "bujur": "104.59 BT",
-    "magnitudo": "4.1",
-    "kedalaman": "4 km",
-    "dirasakan": "II - III Tanggamus"
   }
 ]
