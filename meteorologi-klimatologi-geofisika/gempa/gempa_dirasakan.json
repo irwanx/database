@@ -1,5 +1,29 @@
 [
   {
+    "waktu": "08 Des 2026 11:06:51 WIB",
+    "lintang": "8.32 LS",
+    "bujur": "116.69 BT",
+    "magnitudo": "3.7",
+    "kedalaman": "11 km",
+    "dirasakan": "III Lombok Timur"
+  },
+  {
+    "waktu": "08 Des 2026 08:03:46 WIB",
+    "lintang": "8.26 LS",
+    "bujur": "116.69 BT",
+    "magnitudo": "5.3",
+    "kedalaman": "10 km",
+    "dirasakan": "III Kab. Lombok Utara, III Kab. Lombok Timur, III Kota Mataram, III Kab. Lombok Barat, III Kab. Sumbawa Barat, III Kab. Sumbawa, II-III Kab. Lombok Tengah, II-III Bima"
+  },
+  {
+    "waktu": "07 Des 2026 21:51:13 WIB",
+    "lintang": "8.22 LS",
+    "bujur": "120.61 BT",
+    "magnitudo": "4.5",
+    "kedalaman": "7 km",
+    "dirasakan": "III Kab. Manggarai"
+  },
+  {
     "waktu": "07 Des 2026 14:10:25 WIB",
     "lintang": "0.16 LS",
     "bujur": "123.12 BT",
@@ -94,29 +118,5 @@
     "magnitudo": "3.5",
     "kedalaman": "14 km",
     "dirasakan": "II - III Kota Jayapura, II - III Kab. Jayapura"
-  },
-  {
-    "waktu": "03 Des 2026 02:44:45 WIB",
-    "lintang": "8.33 LS",
-    "bujur": "121.34 BT",
-    "magnitudo": "4.0",
-    "kedalaman": "7 km",
-    "dirasakan": "II - III Kab. Nagekeo, II Manggarai"
-  },
-  {
-    "waktu": "02 Des 2026 20:17:44 WIB",
-    "lintang": "0.76 LS",
-    "bujur": "99.71 BT",
-    "magnitudo": "5.5",
-    "kedalaman": "55 km",
-    "dirasakan": "III Kota Padang, III Padang Panjang, III Bukittinggi, III Pasaman, III Bonjol, III Painan"
-  },
-  {
-    "waktu": "02 Des 2026 04:46:19 WIB",
-    "lintang": "8.53 LS",
-    "bujur": "116.04 BT",
-    "magnitudo": "3.2",
-    "kedalaman": "12 km",
-    "dirasakan": "III Kota Mataram , III Kab. Lombok Barat"
   }
 ]
