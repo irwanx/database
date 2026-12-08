@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "08 Des 2026 12:56:01 WIB",
+    "lintang": "7.62 LS",
+    "bujur": "128.15 BT",
+    "magnitudo": "5.4",
+    "kedalaman": "150 km",
+    "wilayah": "71 km TimurLaut MALUKUBRTDAYA"
+  },
+  {
     "waktu": "08 Des 2026 08:03:46 WIB",
     "lintang": "8.26 LS",
     "bujur": "116.69 BT",
@@ -8,115 +16,107 @@
     "wilayah": "31 km BaratLaut PULAUPANJANG-NTB"
   },
   {
-    "waktu": "30 Okt 2026 03:32:13 WIB",
-    "lintang": "4.40 LS",
-    "bujur": "132.49 BT",
+    "waktu": "07 Des 2026 00:33:58 WIB",
+    "lintang": "10.36 LS",
+    "bujur": "122.57 BT",
     "magnitudo": "5.3",
+    "kedalaman": "28 km",
+    "wilayah": "74 km BaratLaut ROTENDAO-NTT"
+  },
+  {
+    "waktu": "06 Des 2026 13:03:18 WIB",
+    "lintang": "6.25 LS",
+    "bujur": "113.07 BT",
+    "magnitudo": "5.1",
+    "kedalaman": "595 km",
+    "wilayah": "89 km TimurLaut BANGKALAN-JATIM"
+  },
+  {
+    "waktu": "03 Des 2026 18:32:10 WIB",
+    "lintang": "8.37 LS",
+    "bujur": "121.40 BT",
+    "magnitudo": "5.5",
     "kedalaman": "10 km",
-    "wilayah": "139 km BaratLaut TUAL-MALUKU"
+    "wilayah": "35 km TimurLaut MBAY-NAGEKEO-NTT"
   },
   {
-    "waktu": "29 Okt 2026 10:26:49 WIB",
-    "lintang": "5.45 LS",
-    "bujur": "141.90 BT",
-    "magnitudo": "6.0",
-    "kedalaman": "120 km",
-    "wilayah": "153 km Tenggara OKSIBIL-PAPUAPGNGN"
-  },
-  {
-    "waktu": "29 Okt 2026 05:06:47 WIB",
-    "lintang": "6.34 LS",
-    "bujur": "130.52 BT",
-    "magnitudo": "6.4",
-    "kedalaman": "160 km",
-    "wilayah": "201 km BaratLaut TANIMBAR"
-  },
-  {
-    "waktu": "28 Okt 2026 16:32:49 WIB",
-    "lintang": "5.30 LU",
-    "bujur": "125.42 BT",
-    "magnitudo": "5.0",
-    "kedalaman": "10 km",
-    "wilayah": "187 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT"
-  },
-  {
-    "waktu": "28 Okt 2026 08:11:54 WIB",
-    "lintang": "5.59 LU",
-    "bujur": "125.27 BT",
-    "magnitudo": "5.4",
-    "kedalaman": "10 km",
-    "wilayah": "221 km BaratLaut PULAUKARATUNG-SULUT"
-  },
-  {
-    "waktu": "27 Okt 2026 21:43:13 WIB",
-    "lintang": "9.20 LS",
-    "bujur": "110.39 BT",
-    "magnitudo": "5.4",
-    "kedalaman": "10 km",
-    "wilayah": "136 km BaratDaya GUNUNGKIDUL-DIY"
-  },
-  {
-    "waktu": "22 Okt 2026 17:57:49 WIB",
-    "lintang": "3.11 LS",
-    "bujur": "102.14 BT",
+    "waktu": "03 Des 2026 03:07:16 WIB",
+    "lintang": "3.05 LU",
+    "bujur": "126.91 BT",
     "magnitudo": "5.2",
-    "kedalaman": "120 km",
-    "wilayah": "6 km BaratLaut LEBONG-BENGKULU"
+    "kedalaman": "80 km",
+    "wilayah": "108 km Tenggara MELONGUANE-SULUT"
   },
   {
-    "waktu": "21 Okt 2026 14:44:15 WIB",
-    "lintang": "7.75 LS",
-    "bujur": "128.18 BT",
+    "waktu": "02 Des 2026 20:17:44 WIB",
+    "lintang": "0.76 LS",
+    "bujur": "99.71 BT",
+    "magnitudo": "5.5",
+    "kedalaman": "55 km",
+    "wilayah": "49 km BaratDaya PARIAMAN-SUMBAR"
+  },
+  {
+    "waktu": "29 Nov 2026 22:18:57 WIB",
+    "lintang": "0.10 LU",
+    "bujur": "124.09 BT",
     "magnitudo": "5.1",
-    "kedalaman": "96 km",
-    "wilayah": "62 km TimurLaut MALUKUBRTDAYA"
+    "kedalaman": "10 km",
+    "wilayah": "32 km Tenggara BOLAANGUKI-BOLSEL-SULUT"
   },
   {
-    "waktu": "20 Okt 2026 23:29:35 WIB",
-    "lintang": "3.79 LU",
-    "bujur": "95.72 BT",
-    "magnitudo": "5.4",
-    "kedalaman": "74 km",
-    "wilayah": "59 km BaratDaya MEULABOH-ACEHBARAT"
+    "waktu": "29 Nov 2026 08:30:49 WIB",
+    "lintang": "3.00 LU",
+    "bujur": "126.76 BT",
+    "magnitudo": "5.2",
+    "kedalaman": "10 km",
+    "wilayah": "111 km Tenggara MELONGUANE-SULUT"
   },
   {
-    "waktu": "18 Okt 2026 15:00:08 WIB",
-    "lintang": "8.09 LS",
-    "bujur": "120.26 BT",
+    "waktu": "29 Nov 2026 04:03:26 WIB",
+    "lintang": "2.98 LU",
+    "bujur": "126.81 BT",
+    "magnitudo": "5.1",
+    "kedalaman": "10 km",
+    "wilayah": "114 km Tenggara MELONGUANE-SULUT"
+  },
+  {
+    "waktu": "26 Nov 2026 16:08:39 WIB",
+    "lintang": "10.79 LS",
+    "bujur": "117.26 BT",
+    "magnitudo": "5.6",
+    "kedalaman": "10 km",
+    "wilayah": "230 km Tenggara SUMBAWABARAT-NTB"
+  },
+  {
+    "waktu": "25 Nov 2026 19:08:11 WIB",
+    "lintang": "0.43 LS",
+    "bujur": "123.08 BT",
+    "magnitudo": "5.5",
+    "kedalaman": "56 km",
+    "wilayah": "56 km TimurLaut PULAUPUAH-SULTENG"
+  },
+  {
+    "waktu": "23 Nov 2026 18:24:32 WIB",
+    "lintang": "1.44 LU",
+    "bujur": "131.96 BT",
     "magnitudo": "5.3",
     "kedalaman": "10 km",
-    "wilayah": "60 km TimurLaut LABUANBAJO-NTT"
+    "wilayah": "241 km TimurLaut RAJAAMPAT-PAPUABRTDY"
   },
   {
-    "waktu": "12 Okt 2026 04:34:53 WIB",
-    "lintang": "0.64 LU",
-    "bujur": "121.75 BT",
-    "magnitudo": "5.7",
-    "kedalaman": "76 km",
-    "wilayah": "29 km BaratLaut POHUWATO-GORONTALO"
+    "waktu": "23 Nov 2026 14:36:24 WIB",
+    "lintang": "7.63 LS",
+    "bujur": "128.38 BT",
+    "magnitudo": "5.4",
+    "kedalaman": "141 km",
+    "wilayah": "87 km TimurLaut MALUKUBRTDAYA"
   },
   {
-    "waktu": "11 Okt 2026 10:30:20 WIB",
-    "lintang": "8.73 LS",
-    "bujur": "106.47 BT",
-    "magnitudo": "5.7",
+    "waktu": "22 Nov 2026 14:54:39 WIB",
+    "lintang": "3.12 LU",
+    "bujur": "126.57 BT",
+    "magnitudo": "5.4",
     "kedalaman": "10 km",
-    "wilayah": "193 km BaratDaya KAB-SUKABUMI-JABAR"
-  },
-  {
-    "waktu": "09 Okt 2026 12:11:04 WIB",
-    "lintang": "0.77 LU",
-    "bujur": "126.03 BT",
-    "magnitudo": "5.1",
-    "kedalaman": "10 km",
-    "wilayah": "125 km Tenggara BITUNG-SULUT"
-  },
-  {
-    "waktu": "08 Okt 2026 15:07:56 WIB",
-    "lintang": "5.66 LU",
-    "bujur": "125.19 BT",
-    "magnitudo": "5.8",
-    "kedalaman": "10 km",
-    "wilayah": "230 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT"
+    "wilayah": "98 km BaratDaya MELONGUANE-SULUT"
   }
 ]

@@ -1,11 +1,27 @@
 [
   {
+    "waktu": "08 Des 2026 23:27:39 WIB",
+    "lintang": "8.55 LS",
+    "bujur": "116.04 BT",
+    "magnitudo": "2.6",
+    "kedalaman": "14 km",
+    "dirasakan": "II Mataram, II Kab. Lombok Tengah"
+  },
+  {
+    "waktu": "08 Des 2026 23:16:33 WIB",
+    "lintang": "4.10 LS",
+    "bujur": "122.67 BT",
+    "magnitudo": "2.6",
+    "kedalaman": "5 km",
+    "dirasakan": "II-III Moramo"
+  },
+  {
     "waktu": "08 Des 2026 11:06:51 WIB",
     "lintang": "8.32 LS",
     "bujur": "116.69 BT",
     "magnitudo": "3.7",
     "kedalaman": "11 km",
-    "dirasakan": "III Lombok Timur"
+    "dirasakan": "III Lombok Timur, II Lombok Utara"
   },
   {
     "waktu": "08 Des 2026 08:03:46 WIB",
@@ -102,21 +118,5 @@
     "magnitudo": "5.5",
     "kedalaman": "10 km",
     "dirasakan": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai"
-  },
-  {
-    "waktu": "03 Des 2026 05:38:56 WIB",
-    "lintang": "8.22 LS",
-    "bujur": "120.83 BT",
-    "magnitudo": "4.1",
-    "kedalaman": "10 km",
-    "dirasakan": "II-III Kab. Manggarai"
-  },
-  {
-    "waktu": "03 Des 2026 03:20:38 WIB",
-    "lintang": "2.53 LS",
-    "bujur": "140.63 BT",
-    "magnitudo": "3.5",
-    "kedalaman": "14 km",
-    "dirasakan": "II - III Kota Jayapura, II - III Kab. Jayapura"
   }
 ]
