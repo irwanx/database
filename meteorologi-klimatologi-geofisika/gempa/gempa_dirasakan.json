@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "09 Des 2026 19:03:12 WIB",
+    "lintang": "6.20 LS",
+    "bujur": "104.83 BT",
+    "magnitudo": "4.6",
+    "kedalaman": "8 km",
+    "dirasakan": "II Bandar Lampung, II Pesawaran"
+  },
+  {
     "waktu": "08 Des 2026 23:27:39 WIB",
     "lintang": "8.55 LS",
     "bujur": "116.04 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "4.4",
     "kedalaman": "20 km",
     "dirasakan": "II Kuta, II Denpasar"
-  },
-  {
-    "waktu": "03 Des 2026 18:32:10 WIB",
-    "lintang": "8.37 LS",
-    "bujur": "121.40 BT",
-    "magnitudo": "5.5",
-    "kedalaman": "10 km",
-    "dirasakan": "IV Kab. Ende, IV Kab. Sikka, III-IV Kab. Manggarai Timur, III-IV kab. Ngada, II Kab. Sumba Timur, III-IV Kab. Manggarai"
   }
 ]
