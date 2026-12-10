@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "10 Des 2026 01:01:21 WIB",
+    "lintang": "8.89 LS",
+    "bujur": "111.44 BT",
+    "magnitudo": "5.3",
+    "kedalaman": "10 km",
+    "wilayah": "87 km Tenggara PACITAN-JATIM"
+  },
+  {
     "waktu": "09 Des 2026 18:07:17 WIB",
     "lintang": "3.80 LU",
     "bujur": "123.06 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.5",
     "kedalaman": "56 km",
     "wilayah": "56 km TimurLaut PULAUPUAH-SULTENG"
-  },
-  {
-    "waktu": "23 Nov 2026 18:24:32 WIB",
-    "lintang": "1.44 LU",
-    "bujur": "131.96 BT",
-    "magnitudo": "5.3",
-    "kedalaman": "10 km",
-    "wilayah": "241 km TimurLaut RAJAAMPAT-PAPUABRTDY"
   }
 ]

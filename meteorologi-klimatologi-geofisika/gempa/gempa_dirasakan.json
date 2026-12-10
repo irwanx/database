@@ -1,5 +1,21 @@
 [
   {
+    "waktu": "10 Des 2026 09:56:47 WIB",
+    "lintang": "5.30 LU",
+    "bujur": "95.69 BT",
+    "magnitudo": "4.6",
+    "kedalaman": "12 km",
+    "dirasakan": "IV Banda Aceh, IV Aceh Besar, III Aceh Jaya, III Sigli, III Pidie Jaya"
+  },
+  {
+    "waktu": "10 Des 2026 01:01:21 WIB",
+    "lintang": "8.89 LS",
+    "bujur": "111.44 BT",
+    "magnitudo": "5.3",
+    "kedalaman": "10 km",
+    "dirasakan": "III Malang, II-III Pacitan, II-III Trenggalek, II Bantul, II Kulonprogo, II Nganjuk, II Ponorogo, II Tulungagung"
+  },
+  {
     "waktu": "09 Des 2026 19:03:12 WIB",
     "lintang": "6.20 LS",
     "bujur": "104.83 BT",
@@ -102,21 +118,5 @@
     "magnitudo": "3.0",
     "kedalaman": "14 km",
     "dirasakan": "III Mataram, II - III Kab. Lombok Barat"
-  },
-  {
-    "waktu": "04 Des 2026 08:32:59 WIB",
-    "lintang": "8.54 LS",
-    "bujur": "116.04 BT",
-    "magnitudo": "3.2",
-    "kedalaman": "11 km",
-    "dirasakan": "III Mataram, II - III Kab. Lombok Barat, II - III Kab. Lombok Tengah"
-  },
-  {
-    "waktu": "03 Des 2026 19:03:16 WIB",
-    "lintang": "9.39 LS",
-    "bujur": "115.20 BT",
-    "magnitudo": "4.4",
-    "kedalaman": "20 km",
-    "dirasakan": "II Kuta, II Denpasar"
   }
 ]
