@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "11 Des 2026 23:24:55 WIB",
+    "lintang": "4.36 LU",
+    "bujur": "125.86 BT",
+    "magnitudo": "5.3",
+    "kedalaman": "43 km",
+    "wilayah": "92 km TimurLaut TAHUNA-KEP.SANGIHE-SULUT"
+  },
+  {
     "waktu": "10 Des 2026 01:01:21 WIB",
     "lintang": "8.89 LS",
     "bujur": "111.44 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.6",
     "kedalaman": "10 km",
     "wilayah": "230 km Tenggara SUMBAWABARAT-NTB"
-  },
-  {
-    "waktu": "25 Nov 2026 19:08:11 WIB",
-    "lintang": "0.43 LS",
-    "bujur": "123.08 BT",
-    "magnitudo": "5.5",
-    "kedalaman": "56 km",
-    "wilayah": "56 km TimurLaut PULAUPUAH-SULTENG"
   }
 ]

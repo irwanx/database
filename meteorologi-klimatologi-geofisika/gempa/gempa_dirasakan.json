@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "11 Des 2026 15:26:07 WIB",
+    "lintang": "4.72 LU",
+    "bujur": "96.80 BT",
+    "magnitudo": "3.8",
+    "kedalaman": "3 km",
+    "dirasakan": "III-IV Bener Meriah, III-IV Aceh Tengah"
+  },
+  {
     "waktu": "10 Des 2026 18:55:11 WIB",
     "lintang": "5.35 LS",
     "bujur": "104.65 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.1",
     "kedalaman": "595 km",
     "dirasakan": "III Kab. Badung, II Kota Denpasar"
-  },
-  {
-    "waktu": "05 Des 2026 18:50:26 WIB",
-    "lintang": "8.07 LS",
-    "bujur": "120.67 BT",
-    "magnitudo": "3.9",
-    "kedalaman": "3 km",
-    "dirasakan": "II Kab. Manggarai"
   }
 ]
