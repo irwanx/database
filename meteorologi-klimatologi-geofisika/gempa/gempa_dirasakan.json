@@ -1,5 +1,29 @@
 [
   {
+    "waktu": "10 Des 2026 18:55:11 WIB",
+    "lintang": "5.35 LS",
+    "bujur": "104.65 BT",
+    "magnitudo": "3.5",
+    "kedalaman": "2 km",
+    "dirasakan": "III Tanggamus"
+  },
+  {
+    "waktu": "10 Des 2026 17:53:29 WIB",
+    "lintang": "8.54 LS",
+    "bujur": "116.04 BT",
+    "magnitudo": "3.6",
+    "kedalaman": "7 km",
+    "dirasakan": "III Kota Mataram , III Kab. Lombok Barat, II Kab. Lombok Tengah"
+  },
+  {
+    "waktu": "10 Des 2026 15:17:47 WIB",
+    "lintang": "5.34 LS",
+    "bujur": "104.63 BT",
+    "magnitudo": "3.3",
+    "kedalaman": "5 km",
+    "dirasakan": "II Tanggamus"
+  },
+  {
     "waktu": "10 Des 2026 09:56:47 WIB",
     "lintang": "5.30 LU",
     "bujur": "95.69 BT",
@@ -94,29 +118,5 @@
     "magnitudo": "3.9",
     "kedalaman": "3 km",
     "dirasakan": "II Kab. Manggarai"
-  },
-  {
-    "waktu": "04 Des 2026 17:07:59 WIB",
-    "lintang": "4.32 LS",
-    "bujur": "101.96 BT",
-    "magnitudo": "4.4",
-    "kedalaman": "25 km",
-    "dirasakan": "II - III Kota Bengkulu, I-II Bengkulu Utara"
-  },
-  {
-    "waktu": "04 Des 2026 17:00:59 WIB",
-    "lintang": "8.17 LS",
-    "bujur": "120.49 BT",
-    "magnitudo": "4.1",
-    "kedalaman": "5 km",
-    "dirasakan": "II-III Kab. Manggarai"
-  },
-  {
-    "waktu": "04 Des 2026 09:18:12 WIB",
-    "lintang": "8.52 LS",
-    "bujur": "116.06 BT",
-    "magnitudo": "3.0",
-    "kedalaman": "14 km",
-    "dirasakan": "III Mataram, II - III Kab. Lombok Barat"
   }
 ]
