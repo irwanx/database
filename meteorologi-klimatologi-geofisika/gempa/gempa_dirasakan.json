@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "12 Des 2026 09:05:55 WIB",
+    "lintang": "8.18 LS",
+    "bujur": "118.47 BT",
+    "magnitudo": "3.8",
+    "kedalaman": "10 km",
+    "dirasakan": "III Bima"
+  },
+  {
     "waktu": "11 Des 2026 15:26:07 WIB",
     "lintang": "4.72 LU",
     "bujur": "96.80 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "4.3",
     "kedalaman": "11 km",
     "dirasakan": "II Kab. Biak Numfor"
-  },
-  {
-    "waktu": "06 Des 2026 13:03:18 WIB",
-    "lintang": "6.25 LS",
-    "bujur": "113.07 BT",
-    "magnitudo": "5.1",
-    "kedalaman": "595 km",
-    "dirasakan": "III Kab. Badung, II Kota Denpasar"
   }
 ]
