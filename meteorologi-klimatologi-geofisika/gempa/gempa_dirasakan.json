@@ -1,5 +1,29 @@
 [
   {
+    "waktu": "16 Des 2026 07:47:27 WIB",
+    "lintang": "8.33 LS",
+    "bujur": "120.39 BT",
+    "magnitudo": "3.8",
+    "kedalaman": "9 km",
+    "dirasakan": "III Kab. Manggarai"
+  },
+  {
+    "waktu": "15 Des 2026 18:51:58 WIB",
+    "lintang": "0.95 LS",
+    "bujur": "120.34 BT",
+    "magnitudo": "3.0",
+    "kedalaman": "5 km",
+    "dirasakan": "II-III Parigi"
+  },
+  {
+    "waktu": "15 Des 2026 18:17:09 WIB",
+    "lintang": "0.96 LS",
+    "bujur": "120.33 BT",
+    "magnitudo": "3.2",
+    "kedalaman": "11 km",
+    "dirasakan": "II-III Parigi"
+  },
+  {
     "waktu": "12 Des 2026 09:05:55 WIB",
     "lintang": "8.18 LS",
     "bujur": "118.47 BT",
@@ -94,29 +118,5 @@
     "magnitudo": "5.3",
     "kedalaman": "10 km",
     "dirasakan": "III Kab. Lombok Utara, III Kab. Lombok Timur, III Kota Mataram, III Kab. Lombok Barat, III Kab. Sumbawa Barat, III Kab. Sumbawa, II-III Kab. Lombok Tengah, II-III Bima"
-  },
-  {
-    "waktu": "07 Des 2026 21:51:13 WIB",
-    "lintang": "8.22 LS",
-    "bujur": "120.61 BT",
-    "magnitudo": "4.5",
-    "kedalaman": "7 km",
-    "dirasakan": "III Kab. Manggarai"
-  },
-  {
-    "waktu": "07 Des 2026 14:10:25 WIB",
-    "lintang": "0.16 LS",
-    "bujur": "123.12 BT",
-    "magnitudo": "4.7",
-    "kedalaman": "95 km",
-    "dirasakan": "II Kota Gorontalo, II Bone Bolango"
-  },
-  {
-    "waktu": "07 Des 2026 07:49:06 WIB",
-    "lintang": "1.05 LS",
-    "bujur": "134.64 BT",
-    "magnitudo": "4.3",
-    "kedalaman": "11 km",
-    "dirasakan": "II Kab. Biak Numfor"
   }
 ]
