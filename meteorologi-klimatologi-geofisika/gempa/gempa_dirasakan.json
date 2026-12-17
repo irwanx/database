@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "17 Des 2026 09:48:19 WIB",
+    "lintang": "4.07 LS",
+    "bujur": "121.81 BT",
+    "magnitudo": "2.8",
+    "kedalaman": "10 km",
+    "dirasakan": "II - III Kolaka Timur"
+  },
+  {
     "waktu": "16 Des 2026 07:47:27 WIB",
     "lintang": "8.33 LS",
     "bujur": "120.39 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "3.7",
     "kedalaman": "11 km",
     "dirasakan": "III Lombok Timur, II Lombok Utara"
-  },
-  {
-    "waktu": "08 Des 2026 08:03:46 WIB",
-    "lintang": "8.26 LS",
-    "bujur": "116.69 BT",
-    "magnitudo": "5.3",
-    "kedalaman": "10 km",
-    "dirasakan": "III Kab. Lombok Utara, III Kab. Lombok Timur, III Kota Mataram, III Kab. Lombok Barat, III Kab. Sumbawa Barat, III Kab. Sumbawa, II-III Kab. Lombok Tengah, II-III Bima"
   }
 ]
