@@ -1,5 +1,29 @@
 [
   {
+    "waktu": "18 Des 2026 18:39:42 WIB",
+    "lintang": "8.05 LS",
+    "bujur": "110.41 BT",
+    "magnitudo": "3.1",
+    "kedalaman": "11 km",
+    "dirasakan": "II Pacitan"
+  },
+  {
+    "waktu": "18 Des 2026 14:06:49 WIB",
+    "lintang": "9.74 LS",
+    "bujur": "121.39 BT",
+    "magnitudo": "6.8",
+    "kedalaman": "98 km",
+    "dirasakan": "IV-V Saburaijua, IV Kab. Sumba Timur, III-IV Kab. Bima, III-IV Kota Bima, III-IV Kab. Sumbawa, III-IV Kab. Sumbawa Barat, III-IV Kab. Lombok Timur, III-IV Kab. Lombok Utara, III-IV Kota Mataram, III-IV Kab. Lombok Tengah, III-IV Kab. Ende, III Kab. Manggarai Barat, III Kab. Manggarai, III Kab. Sikka, III Kab. Rote, III Kab. Lembata, III Kab. Kupang, III Kota Kupang, II-III Kab. Sumba Barat Daya, II-III Denpasar, II Kab. Timor Tengah Selatan"
+  },
+  {
+    "waktu": "18 Des 2026 11:31:14 WIB",
+    "lintang": "0.48 LS",
+    "bujur": "100.45 BT",
+    "magnitudo": "3.3",
+    "kedalaman": "5 km",
+    "dirasakan": "II - III Padang Panjang, II - III Tanah Datar"
+  },
+  {
     "waktu": "17 Des 2026 09:48:19 WIB",
     "lintang": "4.07 LS",
     "bujur": "121.81 BT",
@@ -94,29 +118,5 @@
     "magnitudo": "4.6",
     "kedalaman": "8 km",
     "dirasakan": "II Bandar Lampung, II Pesawaran"
-  },
-  {
-    "waktu": "08 Des 2026 23:27:39 WIB",
-    "lintang": "8.55 LS",
-    "bujur": "116.04 BT",
-    "magnitudo": "2.6",
-    "kedalaman": "14 km",
-    "dirasakan": "II Mataram, II Kab. Lombok Tengah"
-  },
-  {
-    "waktu": "08 Des 2026 23:16:33 WIB",
-    "lintang": "4.10 LS",
-    "bujur": "122.67 BT",
-    "magnitudo": "2.6",
-    "kedalaman": "5 km",
-    "dirasakan": "II-III Moramo"
-  },
-  {
-    "waktu": "08 Des 2026 11:06:51 WIB",
-    "lintang": "8.32 LS",
-    "bujur": "116.69 BT",
-    "magnitudo": "3.7",
-    "kedalaman": "11 km",
-    "dirasakan": "III Lombok Timur, II Lombok Utara"
   }
 ]
