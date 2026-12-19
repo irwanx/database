@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "19 Des 2026 13:03:03 WIB",
+    "lintang": "4.92 LS",
+    "bujur": "130.44 BT",
+    "magnitudo": "5.9",
+    "kedalaman": "15 km",
+    "dirasakan": "II-III Banda"
+  },
+  {
     "waktu": "18 Des 2026 18:39:42 WIB",
     "lintang": "8.05 LS",
     "bujur": "110.41 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.3",
     "kedalaman": "10 km",
     "dirasakan": "III Malang, II-III Pacitan, II-III Trenggalek, II Bantul, II Kulonprogo, II Nganjuk, II Ponorogo, II Tulungagung"
-  },
-  {
-    "waktu": "09 Des 2026 19:03:12 WIB",
-    "lintang": "6.20 LS",
-    "bujur": "104.83 BT",
-    "magnitudo": "4.6",
-    "kedalaman": "8 km",
-    "dirasakan": "II Bandar Lampung, II Pesawaran"
   }
 ]
