@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "20 Des 2026 13:45:43 WIB",
+    "lintang": "2.75 LS",
+    "bujur": "122.17 BT",
+    "magnitudo": "3.8",
+    "kedalaman": "5 km",
+    "dirasakan": "III Morowali"
+  },
+  {
     "waktu": "19 Des 2026 13:03:03 WIB",
     "lintang": "4.92 LS",
     "bujur": "130.44 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "4.6",
     "kedalaman": "12 km",
     "dirasakan": "IV Banda Aceh, IV Aceh Besar, III Aceh Jaya, III Sigli, III Pidie Jaya"
-  },
-  {
-    "waktu": "10 Des 2026 01:01:21 WIB",
-    "lintang": "8.89 LS",
-    "bujur": "111.44 BT",
-    "magnitudo": "5.3",
-    "kedalaman": "10 km",
-    "dirasakan": "III Malang, II-III Pacitan, II-III Trenggalek, II Bantul, II Kulonprogo, II Nganjuk, II Ponorogo, II Tulungagung"
   }
 ]
