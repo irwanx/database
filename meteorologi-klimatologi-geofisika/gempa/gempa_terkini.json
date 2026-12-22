@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "22 Des 2026 16:30:16 WIB",
+    "lintang": "6.18 LS",
+    "bujur": "104.31 BT",
+    "magnitudo": "5.1",
+    "kedalaman": "18 km",
+    "wilayah": "87 km BaratDaya TANGGAMUS-LAMPUNG"
+  },
+  {
     "waktu": "19 Des 2026 13:03:03 WIB",
     "lintang": "4.92 LS",
     "bujur": "130.44 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.2",
     "kedalaman": "80 km",
     "wilayah": "108 km Tenggara MELONGUANE-SULUT"
-  },
-  {
-    "waktu": "02 Des 2026 20:17:44 WIB",
-    "lintang": "0.76 LS",
-    "bujur": "99.71 BT",
-    "magnitudo": "5.5",
-    "kedalaman": "55 km",
-    "wilayah": "49 km BaratDaya PARIAMAN-SUMBAR"
   }
 ]

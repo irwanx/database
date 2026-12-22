@@ -1,5 +1,21 @@
 [
   {
+    "waktu": "22 Des 2026 16:30:16 WIB",
+    "lintang": "6.18 LS",
+    "bujur": "104.31 BT",
+    "magnitudo": "5.1",
+    "kedalaman": "18 km",
+    "dirasakan": "III Bengkunat, III Pematang Sawah, III Lemong, II - III Liwa, II Semaka"
+  },
+  {
+    "waktu": "22 Des 2026 16:11:55 WIB",
+    "lintang": "8.04 LS",
+    "bujur": "107.90 BT",
+    "magnitudo": "4.2",
+    "kedalaman": "20 km",
+    "dirasakan": "III Pamarican, III Batu Hiu, II-III Cimerak, II - III Cijulang, II Pangandaran, II Cibereum, II Ciwidey, II Cikadu, II Caringin, II Cikajang, II Cianjur, II Tarogong Selatan, II Mekar Wangi, II Pameungpeuk"
+  },
+  {
     "waktu": "22 Des 2026 09:21:26 WIB",
     "lintang": "2.08 LS",
     "bujur": "120.68 BT",
@@ -102,21 +118,5 @@
     "magnitudo": "3.5",
     "kedalaman": "2 km",
     "dirasakan": "III Tanggamus"
-  },
-  {
-    "waktu": "10 Des 2026 17:53:29 WIB",
-    "lintang": "8.54 LS",
-    "bujur": "116.04 BT",
-    "magnitudo": "3.6",
-    "kedalaman": "7 km",
-    "dirasakan": "III Kota Mataram , III Kab. Lombok Barat, II Kab. Lombok Tengah"
-  },
-  {
-    "waktu": "10 Des 2026 15:17:47 WIB",
-    "lintang": "5.34 LS",
-    "bujur": "104.63 BT",
-    "magnitudo": "3.3",
-    "kedalaman": "5 km",
-    "dirasakan": "II Tanggamus"
   }
 ]
