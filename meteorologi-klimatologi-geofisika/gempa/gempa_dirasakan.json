@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "23 Des 2026 05:52:10 WIB",
+    "lintang": "6.83 LS",
+    "bujur": "107.09 BT",
+    "magnitudo": "3.0",
+    "kedalaman": "9 km",
+    "dirasakan": "II - III Warungkondang, II Cilaku, II Cipanas, III Cianjur"
+  },
+  {
     "waktu": "22 Des 2026 16:30:16 WIB",
     "lintang": "6.18 LS",
     "bujur": "104.31 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "3.8",
     "kedalaman": "3 km",
     "dirasakan": "III-IV Bener Meriah, III-IV Aceh Tengah"
-  },
-  {
-    "waktu": "10 Des 2026 18:55:11 WIB",
-    "lintang": "5.35 LS",
-    "bujur": "104.65 BT",
-    "magnitudo": "3.5",
-    "kedalaman": "2 km",
-    "dirasakan": "III Tanggamus"
   }
 ]
