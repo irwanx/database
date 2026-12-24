@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "24 Des 2026 21:22:38 WIB",
+    "lintang": "2.28 LS",
+    "bujur": "98.71 BT",
+    "magnitudo": "5.4",
+    "kedalaman": "10 km",
+    "dirasakan": "III-IV Siberut Selatan"
+  },
+  {
     "waktu": "23 Des 2026 20:28:36 WIB",
     "lintang": "0.31 LS",
     "bujur": "100.25 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "3.2",
     "kedalaman": "11 km",
     "dirasakan": "II-III Parigi"
-  },
-  {
-    "waktu": "12 Des 2026 09:05:55 WIB",
-    "lintang": "8.18 LS",
-    "bujur": "118.47 BT",
-    "magnitudo": "3.8",
-    "kedalaman": "10 km",
-    "dirasakan": "III Bima"
   }
 ]
