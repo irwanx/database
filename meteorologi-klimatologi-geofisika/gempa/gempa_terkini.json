@@ -1,5 +1,21 @@
 [
   {
+    "waktu": "24 Des 2026 21:37:10 WIB",
+    "lintang": "5.62 LU",
+    "bujur": "126.52 BT",
+    "magnitudo": "5.6",
+    "kedalaman": "53 km",
+    "wilayah": "114 km BaratLaut PULAUKARATUNG-SULUT"
+  },
+  {
+    "waktu": "24 Des 2026 21:22:38 WIB",
+    "lintang": "2.28 LS",
+    "bujur": "98.71 BT",
+    "magnitudo": "5.4",
+    "kedalaman": "10 km",
+    "wilayah": "99 km BaratDaya KEP-MENTAWAI-SUMBAR"
+  },
+  {
     "waktu": "22 Des 2026 16:30:16 WIB",
     "lintang": "6.18 LS",
     "bujur": "104.31 BT",
@@ -102,21 +118,5 @@
     "magnitudo": "5.1",
     "kedalaman": "595 km",
     "wilayah": "89 km TimurLaut BANGKALAN-JATIM"
-  },
-  {
-    "waktu": "03 Des 2026 18:32:10 WIB",
-    "lintang": "8.37 LS",
-    "bujur": "121.40 BT",
-    "magnitudo": "5.5",
-    "kedalaman": "10 km",
-    "wilayah": "35 km TimurLaut MBAY-NAGEKEO-NTT"
-  },
-  {
-    "waktu": "03 Des 2026 03:07:16 WIB",
-    "lintang": "3.05 LU",
-    "bujur": "126.91 BT",
-    "magnitudo": "5.2",
-    "kedalaman": "80 km",
-    "wilayah": "108 km Tenggara MELONGUANE-SULUT"
   }
 ]
