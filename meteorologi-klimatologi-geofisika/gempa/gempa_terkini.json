@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "26 Des 2026 04:52:21 WIB",
+    "lintang": "0.97 LU",
+    "bujur": "119.82 BT",
+    "magnitudo": "5.9",
+    "kedalaman": "10 km",
+    "wilayah": "104 km BaratLaut TOLI-TOLI-SULTENG"
+  },
+  {
     "waktu": "24 Des 2026 21:37:10 WIB",
     "lintang": "5.62 LU",
     "bujur": "126.52 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.3",
     "kedalaman": "28 km",
     "wilayah": "74 km BaratLaut ROTENDAO-NTT"
-  },
-  {
-    "waktu": "06 Des 2026 13:03:18 WIB",
-    "lintang": "6.25 LS",
-    "bujur": "113.07 BT",
-    "magnitudo": "5.1",
-    "kedalaman": "595 km",
-    "wilayah": "89 km TimurLaut BANGKALAN-JATIM"
   }
 ]

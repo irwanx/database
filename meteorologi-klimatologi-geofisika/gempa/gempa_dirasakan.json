@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "26 Des 2026 04:52:21 WIB",
+    "lintang": "0.97 LU",
+    "bujur": "119.82 BT",
+    "magnitudo": "5.9",
+    "kedalaman": "10 km",
+    "dirasakan": "IV Toli-Toli, IV Dampelas"
+  },
+  {
     "waktu": "24 Des 2026 21:22:38 WIB",
     "lintang": "2.28 LS",
     "bujur": "98.71 BT",
@@ -109,14 +117,6 @@
     "bujur": "120.34 BT",
     "magnitudo": "3.0",
     "kedalaman": "5 km",
-    "dirasakan": "II-III Parigi"
-  },
-  {
-    "waktu": "15 Des 2026 18:17:09 WIB",
-    "lintang": "0.96 LS",
-    "bujur": "120.33 BT",
-    "magnitudo": "3.2",
-    "kedalaman": "11 km",
     "dirasakan": "II-III Parigi"
   }
 ]
