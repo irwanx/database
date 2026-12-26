@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "27 Des 2026 04:08:33 WIB",
+    "lintang": "7.19 LS",
+    "bujur": "123.47 BT",
+    "magnitudo": "5.6",
+    "kedalaman": "679 km",
+    "wilayah": "136 km TimurLaut LARANTUKA-NTT"
+  },
+  {
     "waktu": "26 Des 2026 04:52:21 WIB",
     "lintang": "0.97 LU",
     "bujur": "119.82 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.3",
     "kedalaman": "10 km",
     "wilayah": "31 km BaratLaut PULAUPANJANG-NTB"
-  },
-  {
-    "waktu": "07 Des 2026 00:33:58 WIB",
-    "lintang": "10.36 LS",
-    "bujur": "122.57 BT",
-    "magnitudo": "5.3",
-    "kedalaman": "28 km",
-    "wilayah": "74 km BaratLaut ROTENDAO-NTT"
   }
 ]
