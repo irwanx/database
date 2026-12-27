@@ -1,5 +1,21 @@
 [
   {
+    "waktu": "27 Des 2026 11:03:09 WIB",
+    "lintang": "3.12 LS",
+    "bujur": "127.17 BT",
+    "magnitudo": "5.2",
+    "kedalaman": "10 km",
+    "wilayah": "17 km TimurLaut BURU-MALUKU"
+  },
+  {
+    "waktu": "27 Des 2026 09:30:33 WIB",
+    "lintang": "5.17 LU",
+    "bujur": "126.48 BT",
+    "magnitudo": "5.4",
+    "kedalaman": "10 km",
+    "wilayah": "80 km BaratLaut PULAUKARATUNG-SULUT"
+  },
+  {
     "waktu": "27 Des 2026 04:08:33 WIB",
     "lintang": "7.19 LS",
     "bujur": "123.47 BT",
@@ -102,21 +118,5 @@
     "magnitudo": "5.2",
     "kedalaman": "111 km",
     "wilayah": "138 km BaratDaya MALUKUTENGGARA"
-  },
-  {
-    "waktu": "08 Des 2026 12:56:01 WIB",
-    "lintang": "7.62 LS",
-    "bujur": "128.15 BT",
-    "magnitudo": "5.4",
-    "kedalaman": "150 km",
-    "wilayah": "71 km TimurLaut MALUKUBRTDAYA"
-  },
-  {
-    "waktu": "08 Des 2026 08:03:46 WIB",
-    "lintang": "8.26 LS",
-    "bujur": "116.69 BT",
-    "magnitudo": "5.3",
-    "kedalaman": "10 km",
-    "wilayah": "31 km BaratLaut PULAUPANJANG-NTB"
   }
 ]

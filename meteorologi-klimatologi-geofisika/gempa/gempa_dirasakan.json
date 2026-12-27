@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "27 Des 2026 11:03:09 WIB",
+    "lintang": "3.12 LS",
+    "bujur": "127.17 BT",
+    "magnitudo": "5.2",
+    "kedalaman": "10 km",
+    "dirasakan": "IV Namlea"
+  },
+  {
     "waktu": "26 Des 2026 04:52:21 WIB",
     "lintang": "0.97 LU",
     "bujur": "119.82 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "3.8",
     "kedalaman": "9 km",
     "dirasakan": "III Kab. Manggarai"
-  },
-  {
-    "waktu": "15 Des 2026 18:51:58 WIB",
-    "lintang": "0.95 LS",
-    "bujur": "120.34 BT",
-    "magnitudo": "3.0",
-    "kedalaman": "5 km",
-    "dirasakan": "II-III Parigi"
   }
 ]
