@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "28 Des 2026 03:48:32 WIB",
+    "lintang": "6.72 LS",
+    "bujur": "107.37 BT",
+    "magnitudo": "3.2",
+    "kedalaman": "5 km",
+    "dirasakan": "II - III Plered, II - III Darangdan, II - III Cipeundeuy, II - III Tegalwaru"
+  },
+  {
     "waktu": "27 Des 2026 18:05:35 WIB",
     "lintang": "9.69 LS",
     "bujur": "114.80 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "3.3",
     "kedalaman": "5 km",
     "dirasakan": "II - III Padang Panjang, II - III Tanah Datar"
-  },
-  {
-    "waktu": "17 Des 2026 09:48:19 WIB",
-    "lintang": "4.07 LS",
-    "bujur": "121.81 BT",
-    "magnitudo": "2.8",
-    "kedalaman": "10 km",
-    "dirasakan": "II - III Kolaka Timur"
   }
 ]
