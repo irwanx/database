@@ -158,86 +158,86 @@
   {
     "mata_uang": "AED",
     "nilai": "1,00",
-    "kurs_jual": "5.046,07",
+    "kurs_jual": "5.046,48",
     "kurs_beli": "4.995,59"
   },
   {
     "mata_uang": "AUD",
     "nilai": "1,00",
-    "kurs_jual": "12.027,40",
-    "kurs_beli": "11.904,05"
+    "kurs_jual": "12.034,26",
+    "kurs_beli": "11.910,85"
   },
   {
     "mata_uang": "BND",
     "nilai": "1,00",
-    "kurs_jual": "14.244,58",
-    "kurs_beli": "14.099,59"
+    "kurs_jual": "14.243,94",
+    "kurs_beli": "14.094,62"
   },
   {
     "mata_uang": "CAD",
     "nilai": "1,00",
-    "kurs_jual": "12.887,48",
-    "kurs_beli": "12.757,47"
+    "kurs_jual": "12.896,05",
+    "kurs_beli": "12.765,07"
   },
   {
     "mata_uang": "CHF",
     "nilai": "1,00",
-    "kurs_jual": "21.382,49",
-    "kurs_beli": "21.162,40"
+    "kurs_jual": "21.394,68",
+    "kurs_beli": "21.174,46"
   },
   {
     "mata_uang": "CNH",
     "nilai": "1,00",
-    "kurs_jual": "2.760,77",
-    "kurs_beli": "2.733,13"
+    "kurs_jual": "2.762,42",
+    "kurs_beli": "2.734,69"
   },
   {
     "mata_uang": "CNY",
     "nilai": "1,00",
-    "kurs_jual": "2.762,62",
-    "kurs_beli": "2.734,80"
+    "kurs_jual": "2.764,69",
+    "kurs_beli": "2.736,81"
   },
   {
     "mata_uang": "DKK",
     "nilai": "1,00",
-    "kurs_jual": "2.649,54",
-    "kurs_beli": "2.622,95"
+    "kurs_jual": "2.649,03",
+    "kurs_beli": "2.622,30"
   },
   {
     "mata_uang": "EUR",
     "nilai": "1,00",
-    "kurs_jual": "19.805,36",
-    "kurs_beli": "19.606,46"
+    "kurs_jual": "19.803,80",
+    "kurs_beli": "19.601,25"
   },
   {
     "mata_uang": "GBP",
     "nilai": "1,00",
-    "kurs_jual": "23.637,82",
-    "kurs_beli": "23.398,95"
+    "kurs_jual": "23.666,33",
+    "kurs_beli": "23.421,67"
   },
   {
     "mata_uang": "HKD",
     "nilai": "1,00",
-    "kurs_jual": "2.365,58",
-    "kurs_beli": "2.342,01"
+    "kurs_jual": "2.365,05",
+    "kurs_beli": "2.341,31"
   },
   {
     "mata_uang": "JPY",
     "nilai": "100,00",
-    "kurs_jual": "11.473,63",
-    "kurs_beli": "11.358,05"
+    "kurs_jual": "11.461,39",
+    "kurs_beli": "11.345,94"
   },
   {
     "mata_uang": "KRW",
     "nilai": "1,00",
-    "kurs_jual": "13,83",
-    "kurs_beli": "13,69"
+    "kurs_jual": "13,84",
+    "kurs_beli": "13,70"
   },
   {
     "mata_uang": "KWD",
     "nilai": "1,00",
-    "kurs_jual": "59.771,65",
-    "kurs_beli": "59.157,83"
+    "kurs_jual": "59.778,13",
+    "kurs_beli": "59.164,24"
   },
   {
     "mata_uang": "LAK",
@@ -248,62 +248,62 @@
   {
     "mata_uang": "MYR",
     "nilai": "1,00",
-    "kurs_jual": "4.436,72",
-    "kurs_beli": "4.387,33"
+    "kurs_jual": "4.444,65",
+    "kurs_beli": "4.395,16"
   },
   {
     "mata_uang": "NOK",
     "nilai": "1,00",
-    "kurs_jual": "1.859,75",
-    "kurs_beli": "1.838,48"
+    "kurs_jual": "1.862,04",
+    "kurs_beli": "1.842,03"
   },
   {
     "mata_uang": "NZD",
     "nilai": "1,00",
-    "kurs_jual": "9.940,67",
-    "kurs_beli": "9.836,26"
+    "kurs_jual": "9.952,87",
+    "kurs_beli": "9.848,33"
   },
   {
     "mata_uang": "PGK",
     "nilai": "1,00",
-    "kurs_jual": "4.256,85",
-    "kurs_beli": "3.902,58"
+    "kurs_jual": "4.248,04",
+    "kurs_beli": "3.912,18"
   },
   {
     "mata_uang": "PHP",
     "nilai": "1,00",
-    "kurs_jual": "288,67",
-    "kurs_beli": "285,56"
+    "kurs_jual": "288,64",
+    "kurs_beli": "285,51"
   },
   {
     "mata_uang": "SAR",
     "nilai": "1,00",
-    "kurs_jual": "4.941,13",
-    "kurs_beli": "4.891,18"
+    "kurs_jual": "4.941,14",
+    "kurs_beli": "4.891,19"
   },
   {
     "mata_uang": "SEK",
     "nilai": "1,00",
-    "kurs_jual": "1.762,52",
-    "kurs_beli": "1.744,15"
+    "kurs_jual": "1.759,15",
+    "kurs_beli": "1.740,82"
   },
   {
     "mata_uang": "SGD",
     "nilai": "1,00",
-    "kurs_jual": "14.244,58",
-    "kurs_beli": "14.099,59"
+    "kurs_jual": "14.240,65",
+    "kurs_beli": "14.097,87"
   },
   {
     "mata_uang": "THB",
     "nilai": "1,00",
-    "kurs_jual": "543,15",
-    "kurs_beli": "537,59"
+    "kurs_jual": "543,84",
+    "kurs_beli": "538,12"
   },
   {
     "mata_uang": "USD",
     "nilai": "1,00",
-    "kurs_jual": "18.532,20",
-    "kurs_beli": "18.347,80"
+    "kurs_jual": "18.534,21",
+    "kurs_beli": "18.349,79"
   },
   {
     "mata_uang": "VND",
