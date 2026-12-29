@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "29 Des 2026 23:36:38 WIB",
+    "lintang": "8.04 LS",
+    "bujur": "107.85 BT",
+    "magnitudo": "4.5",
+    "kedalaman": "22 km",
+    "dirasakan": "III Pangandaran"
+  },
+  {
     "waktu": "29 Des 2026 12:08:13 WIB",
     "lintang": "0.91 LU",
     "bujur": "117.96 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "5.9",
     "kedalaman": "15 km",
     "dirasakan": "II-III Banda"
-  },
-  {
-    "waktu": "18 Des 2026 18:39:42 WIB",
-    "lintang": "8.05 LS",
-    "bujur": "110.41 BT",
-    "magnitudo": "3.1",
-    "kedalaman": "11 km",
-    "dirasakan": "II Pacitan"
   }
 ]
