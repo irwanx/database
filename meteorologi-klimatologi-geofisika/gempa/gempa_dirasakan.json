@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "30 Des 2026 13:05:47 WIB",
+    "lintang": "7.63 LS",
+    "bujur": "114.10 BT",
+    "magnitudo": "4.6",
+    "kedalaman": "20 km",
+    "dirasakan": "IV Situbondo, III Probolinggo, III Sumenep, III Denpasar"
+  },
+  {
     "waktu": "29 Des 2026 23:36:38 WIB",
     "lintang": "8.04 LS",
     "bujur": "107.85 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "3.8",
     "kedalaman": "5 km",
     "dirasakan": "III Morowali"
-  },
-  {
-    "waktu": "19 Des 2026 13:03:03 WIB",
-    "lintang": "4.92 LS",
-    "bujur": "130.44 BT",
-    "magnitudo": "5.9",
-    "kedalaman": "15 km",
-    "dirasakan": "II-III Banda"
   }
 ]
