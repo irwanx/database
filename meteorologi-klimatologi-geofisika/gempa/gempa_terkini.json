@@ -1,5 +1,21 @@
 [
   {
+    "waktu": "31 Des 2026 18:37:02 WIB",
+    "lintang": "1.90 LS",
+    "bujur": "138.18 BT",
+    "magnitudo": "5.4",
+    "kedalaman": "10 km",
+    "wilayah": "47 km TimurLaut KASONAWEJA-PAPUA"
+  },
+  {
+    "waktu": "31 Des 2026 09:16:57 WIB",
+    "lintang": "9.69 LS",
+    "bujur": "111.77 BT",
+    "magnitudo": "6.8",
+    "kedalaman": "10 km",
+    "wilayah": "178 km Tenggara TRENGGALEK-JATIM"
+  },
+  {
     "waktu": "27 Des 2026 11:03:09 WIB",
     "lintang": "3.12 LS",
     "bujur": "127.17 BT",
@@ -102,21 +118,5 @@
     "magnitudo": "5.3",
     "kedalaman": "10 km",
     "wilayah": "87 km Tenggara PACITAN-JATIM"
-  },
-  {
-    "waktu": "09 Des 2026 18:07:17 WIB",
-    "lintang": "3.80 LU",
-    "bujur": "123.06 BT",
-    "magnitudo": "5.3",
-    "kedalaman": "534 km",
-    "wilayah": "270 km BaratLaut TAHUNA-KEP.SANGIHE-SULUT"
-  },
-  {
-    "waktu": "09 Des 2026 16:54:58 WIB",
-    "lintang": "6.09 LS",
-    "bujur": "131.56 BT",
-    "magnitudo": "5.2",
-    "kedalaman": "111 km",
-    "wilayah": "138 km BaratDaya MALUKUTENGGARA"
   }
 ]
