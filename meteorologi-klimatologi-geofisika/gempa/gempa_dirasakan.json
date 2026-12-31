@@ -1,5 +1,13 @@
 [
   {
+    "waktu": "31 Des 2026 08:56:40 WIB",
+    "lintang": "7.93 LS",
+    "bujur": "110.50 BT",
+    "magnitudo": "3.3",
+    "kedalaman": "14 km",
+    "dirasakan": "II Bantul"
+  },
+  {
     "waktu": "30 Des 2026 13:05:47 WIB",
     "lintang": "7.63 LS",
     "bujur": "114.10 BT",
@@ -110,13 +118,5 @@
     "magnitudo": "3.7",
     "kedalaman": "4 km",
     "dirasakan": "II - III Poso"
-  },
-  {
-    "waktu": "20 Des 2026 13:45:43 WIB",
-    "lintang": "2.75 LS",
-    "bujur": "122.17 BT",
-    "magnitudo": "3.8",
-    "kedalaman": "5 km",
-    "dirasakan": "III Morowali"
   }
 ]
